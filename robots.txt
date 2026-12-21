@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rahilshameem18.github.io/nova-english/sitemap.xml
